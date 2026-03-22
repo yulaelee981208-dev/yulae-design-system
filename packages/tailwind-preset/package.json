@@ -1,0 +1,13 @@
+{
+  "name": "@yulae/tailwind-preset",
+  "version": "0.1.0",
+  "description": "Tailwind CSS v4 preset — globals.css with design tokens",
+  "main": "src/globals.css",
+  "exports": {
+    ".": "./src/globals.css"
+  },
+  "scripts": {
+    "build": "echo 'CSS-only package — no build needed'"
+  },
+  "files": ["src"]
+}
